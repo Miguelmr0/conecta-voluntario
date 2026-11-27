@@ -41,7 +41,6 @@ Entre as funcionalidades previstas para o sistema, destacam-se:
 |---|---|
 | HTML | Estrutura das páginas |
 | CSS | Estilização e apresentação visual |
-| JavaScript | Interatividade no front-end |
 | Bootstrap | Componentes e responsividade da interface |
 | Java | Desenvolvimento do back-end |
 | Spring Boot | Organização e desenvolvimento da aplicação back-end |
